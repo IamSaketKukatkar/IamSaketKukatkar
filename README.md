@@ -53,15 +53,11 @@ Language models are fluent by default. Being right takes engineering. That is th
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/LLM_Evaluation-202441?style=flat-square" alt="LLM Evaluation" />
@@ -72,13 +68,6 @@ Language models are fluent by default. Being right takes engineering. That is th
 </p>
 
 <br />
-
-### Activity
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=IamSaketKukatkar&hide_border=true&background=0D1117&ring=A5B4FC&fire=A5B4FC&currStreakLabel=A5B4FC&sideLabels=A9B4C7&dates=758198&currStreakNum=F0F3FA&sideNums=F0F3FA" alt="GitHub streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamSaketKukatkar&layout=compact&hide_border=true&bg_color=0D1117&title_color=A5B4FC&text_color=A9B4C7&langs_count=6" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A5B4FC,50:202441,100:0D1117&height=100&section=footer" width="100%" alt="" />
