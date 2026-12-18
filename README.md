@@ -3,6 +3,8 @@
 </div>
 
 <div align="center">
+  <img src="avatar.png" width="140" alt="Saket Kukatkar" />
+  <br><br>
   <b>python · reverse engineering · breaking llms</b>
   <br>
   <sub>automate the boring stuff, reverse engineer the interesting stuff</sub>
